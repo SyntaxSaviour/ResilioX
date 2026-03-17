@@ -1,0 +1,30 @@
+[
+  {
+    "zone": "Zone A",
+    "temperature": 30,
+    "humidity": 65,
+    "rainfall": 10,
+    "traffic_density": 70
+  },
+  {
+    "zone": "Zone B",
+    "temperature": 31,
+    "humidity": 60,
+    "rainfall": 5,
+    "traffic_density": 80
+  },
+  {
+    "zone": "Zone C",
+    "temperature": 29,
+    "humidity": 70,
+    "rainfall": 15,
+    "traffic_density": 60
+  },
+  {
+    "zone": "Zone D",
+    "temperature": 32,
+    "humidity": 55,
+    "rainfall": 8,
+    "traffic_density": 75
+  }
+]
